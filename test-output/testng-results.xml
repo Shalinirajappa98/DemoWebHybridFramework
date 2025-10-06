@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Suitehas started execution]]>
+    </line>
+    <line>
+      <![CDATA[loginhas started execution]]>
+    </line>
+    <line>
+      <![CDATA[addToCardhas started execution]]>
+    </line>
+    <line>
+      <![CDATA[removeFromCardhas started execution]]>
+    </line>
+    <line>
+      <![CDATA[addToWishlisthas started execution]]>
+    </line>
+    <line>
+      <![CDATA[removeWishlisthas started execution]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-10-06T13:26:59 IST" name="Suite" finished-at="2025-10-06T13:28:19 IST" duration-ms="80006">
+    <groups>
+    </groups>
+    <test started-at="2025-10-06T13:26:59 IST" name="Test" finished-at="2025-10-06T13:28:19 IST" duration-ms="80006">
+      <class name="testCases.Tc004_Removecard">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testCases.Tc004_Removecard@1fa121e2]" started-at="2025-10-06T13:27:25 IST" name="setUp" finished-at="2025-10-06T13:27:32 IST" duration-ms="6641" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="login()[pri:0, instance:testCases.Tc004_Removecard@1fa121e2]" started-at="2025-10-06T13:27:32 IST" name="login" finished-at="2025-10-06T13:27:34 IST" duration-ms="2294" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="removeFromCard()[pri:0, instance:testCases.Tc004_Removecard@1fa121e2]" started-at="2025-10-06T13:27:34 IST" name="removeFromCard" finished-at="2025-10-06T13:27:43 IST" duration-ms="8561" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[removeFromCardhas started execution]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- removeFromCard -->
+        <test-method is-config="true" signature="tearUp()[pri:0, instance:testCases.Tc004_Removecard@1fa121e2]" started-at="2025-10-06T13:27:43 IST" name="tearUp" finished-at="2025-10-06T13:27:43 IST" duration-ms="250" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearUp -->
+      </class> <!-- testCases.Tc004_Removecard -->
+      <class name="testCases.TC003_AddtocardTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testCases.TC003_AddtocardTest@3cd3e762]" started-at="2025-10-06T13:27:10 IST" name="setUp" finished-at="2025-10-06T13:27:19 IST" duration-ms="8473" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="login()[pri:0, instance:testCases.TC003_AddtocardTest@3cd3e762]" started-at="2025-10-06T13:27:19 IST" name="login" finished-at="2025-10-06T13:27:20 IST" duration-ms="853" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="addToCard()[pri:0, instance:testCases.TC003_AddtocardTest@3cd3e762]" started-at="2025-10-06T13:27:20 IST" name="addToCard" finished-at="2025-10-06T13:27:25 IST" duration-ms="5276" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[addToCardhas started execution]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- addToCard -->
+        <test-method is-config="true" signature="tearUp()[pri:0, instance:testCases.TC003_AddtocardTest@3cd3e762]" started-at="2025-10-06T13:27:25 IST" name="tearUp" finished-at="2025-10-06T13:27:25 IST" duration-ms="182" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearUp -->
+      </class> <!-- testCases.TC003_AddtocardTest -->
+      <class name="testCases.TC002_LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testCases.TC002_LoginTest@1e800aaa]" started-at="2025-10-06T13:26:59 IST" name="setUp" finished-at="2025-10-06T13:27:07 IST" duration-ms="7892" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="login()[pri:0, instance:testCases.TC002_LoginTest@1e800aaa]" started-at="2025-10-06T13:27:07 IST" name="login" finished-at="2025-10-06T13:27:10 IST" duration-ms="3170" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[loginhas started execution]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="tearUp()[pri:0, instance:testCases.TC002_LoginTest@1e800aaa]" started-at="2025-10-06T13:27:10 IST" name="tearUp" finished-at="2025-10-06T13:27:10 IST" duration-ms="189" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearUp -->
+      </class> <!-- testCases.TC002_LoginTest -->
+      <class name="testCases.TC006_RovefromwishlistTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testCases.TC006_RovefromwishlistTest@4116aac9]" started-at="2025-10-06T13:28:00 IST" name="setUp" finished-at="2025-10-06T13:28:07 IST" duration-ms="6943" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="login()[pri:0, instance:testCases.TC006_RovefromwishlistTest@4116aac9]" started-at="2025-10-06T13:28:07 IST" name="login" finished-at="2025-10-06T13:28:09 IST" duration-ms="1931" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="removeWishlist()[pri:0, instance:testCases.TC006_RovefromwishlistTest@4116aac9]" started-at="2025-10-06T13:28:09 IST" name="removeWishlist" finished-at="2025-10-06T13:28:19 IST" duration-ms="9724" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[removeWishlisthas started execution]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- removeWishlist -->
+        <test-method is-config="true" signature="tearUp()[pri:0, instance:testCases.TC006_RovefromwishlistTest@4116aac9]" started-at="2025-10-06T13:28:19 IST" name="tearUp" finished-at="2025-10-06T13:28:19 IST" duration-ms="534" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearUp -->
+      </class> <!-- testCases.TC006_RovefromwishlistTest -->
+      <class name="testCases.Tc005_addToWishlistTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testCases.Tc005_addToWishlistTest@7eac9008]" started-at="2025-10-06T13:27:43 IST" name="setUp" finished-at="2025-10-06T13:27:50 IST" duration-ms="6685" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="login()[pri:0, instance:testCases.Tc005_addToWishlistTest@7eac9008]" started-at="2025-10-06T13:27:50 IST" name="login" finished-at="2025-10-06T13:27:52 IST" duration-ms="2124" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="addToWishlist()[pri:0, instance:testCases.Tc005_addToWishlistTest@7eac9008]" started-at="2025-10-06T13:27:52 IST" name="addToWishlist" finished-at="2025-10-06T13:28:00 IST" duration-ms="7951" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[addToWishlisthas started execution]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- addToWishlist -->
+        <test-method is-config="true" signature="tearUp()[pri:0, instance:testCases.Tc005_addToWishlistTest@7eac9008]" started-at="2025-10-06T13:28:00 IST" name="tearUp" finished-at="2025-10-06T13:28:00 IST" duration-ms="248" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearUp -->
+      </class> <!-- testCases.Tc005_addToWishlistTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
